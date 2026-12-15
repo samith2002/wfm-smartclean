@@ -1,0 +1,25 @@
+{
+  "name": "wfm-smartclean",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "mobile": "npm run start -w @wfm/mobile",
+    "api": "npm run dev -w @wfm/api"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+.expo
+*.docx
+package-lock.json
+apps/mobile/assets
+expo-env.d.ts

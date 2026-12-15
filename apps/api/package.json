@@ -1,0 +1,32 @@
+{
+  "name": "@wfm/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "import-scope": "tsx scripts/import-scope.ts",
+    "translate-seed": "tsx scripts/translate-seed.ts",
+    "publish-property": "tsx scripts/publish-property.ts"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^9.4.1",
+    "@google-cloud/storage": "^9.1.0",
+    "@hono/node-server": "^2.1.12",
+    "@wfm/shared": "*",
+    "google-auth-library": "^11.4.1",
+    "hono": "^5.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "mammoth": "^1.13.1",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.16",
+    "vitest": "^5.1.2"
+  }
+}

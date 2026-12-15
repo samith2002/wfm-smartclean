@@ -1,0 +1,1988 @@
+{
+  "property": {
+    "id": "galpin-motors",
+    "name": "Galpin Motors",
+    "schedulingNote": "Day porter duties will be prioritized based on the service hours selected by the client. Completion of all listed tasks is subject to the allotted service time."
+  },
+  "departments": [
+    {
+      "id": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "name": "Ford Showroom",
+      "order": 0
+    },
+    {
+      "id": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "name": "Ford Service",
+      "order": 1
+    },
+    {
+      "id": "galpin-motors-executive-office",
+      "propertyId": "galpin-motors",
+      "name": "Executive Office",
+      "order": 2
+    },
+    {
+      "id": "galpin-motors-horseless-carriage",
+      "propertyId": "galpin-motors",
+      "name": "Horseless Carriage",
+      "order": 3
+    },
+    {
+      "id": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "name": "Mustang Building",
+      "order": 4
+    },
+    {
+      "id": "galpin-motors-ford-parts",
+      "propertyId": "galpin-motors",
+      "name": "Ford Parts",
+      "order": 5
+    },
+    {
+      "id": "galpin-motors-maintenance-and-it-building",
+      "propertyId": "galpin-motors",
+      "name": "Maintenance and IT Building",
+      "order": 6
+    },
+    {
+      "id": "galpin-motors-advertising",
+      "propertyId": "galpin-motors",
+      "name": "Advertising",
+      "order": 7
+    },
+    {
+      "id": "galpin-motors-ford-used-cars",
+      "propertyId": "galpin-motors",
+      "name": "Ford Used Cars",
+      "order": 8
+    }
+  ],
+  "areas": [
+    {
+      "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Main Entrance Area(s)-Show Room",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room-l1",
+          "order": 0,
+          "text": "Dust and wipe window sills as needed.",
+          "textEs": "Sacuda el polvo y limpie los alféizares de las ventanas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room-l2",
+          "order": 1,
+          "text": "Spot-clean glass entrance doors to remove fingerprints and smudges; dust doorframes and wipe door handles.",
+          "textEs": "Limpie las manchas de las puertas de entrada de vidrio para eliminar huellas dactilares y manchas; sacuda el polvo de los marcos de las puertas y limpie las manijas de las puertas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room-l4",
+          "order": 3,
+          "text": "Vacuum area rugs and carpeted floors if applicable.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados si corresponde."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room-l5",
+          "order": 4,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-main-entrance-area-s-show-room-l6",
+          "order": 5,
+          "text": "Perform annual showroom floor cleaning, including washing and sealing.",
+          "textEs": "Realice la limpieza anual de los pisos de la sala de exhibición, incluyendo el lavado y sellado."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-showroom-dealership-offices-s",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Dealership Offices(s)",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-dealership-offices-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-dealership-offices-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-dealership-offices-s-l3",
+          "order": 2,
+          "text": "Gently wipe accessible office furniture surfaces to remove dust, dirt, and smudges without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de los muebles de oficina para eliminar polvo, suciedad y manchas sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-dealership-offices-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-dealership-offices-s-l5",
+          "order": 4,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-dealership-offices-s-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-showroom-restroom-s-inside-and-back-area",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Restroom(s) / Inside and Back Area)",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-inside-and-back-area-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets.",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, los aros de descarga, los desagües y las salidas de desbordamiento."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-inside-and-back-area-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-inside-and-back-area-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-inside-and-back-area-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-inside-and-back-area-l5",
+          "order": 4,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-showroom-elevator",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Elevator",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-elevator-l1",
+          "order": 0,
+          "text": "Spot clean elevator cab walls, ceiling, and check for unauthorized marks, if possible, without damaging surface (report to management).",
+          "textEs": "Limpie las manchas de las paredes y el techo de la cabina del ascensor, y verifique si hay marcas no autorizadas, de ser posible, sin dañar la superficie (reporte a la administración)."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-elevator-l2",
+          "order": 1,
+          "text": "Clean threshold of elevator; ensure there is no dust and debris in between.",
+          "textEs": "Limpie el umbral del ascensor; asegúrese de que no haya polvo ni residuos en medio."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-elevator-l3",
+          "order": 2,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-showroom-2nd-floor-stairwell-s",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "E",
+      "name": "2nd Floor: Stairwell(s)",
+      "order": 4,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-2nd-floor-stairwell-s-l1",
+          "order": 0,
+          "text": "Sweep and damp-mop stairs and landings; spot-clean as needed.",
+          "textEs": "Barra y trapee con un trapeador húmedo las escaleras y descansos; limpie las manchas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-2nd-floor-stairwell-s-l2",
+          "order": 1,
+          "text": "Wipe handrails and window sills.",
+          "textEs": "Limpie los pasamanos y los alféizares de las ventanas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-2nd-floor-stairwell-s-l3",
+          "order": 2,
+          "text": "Remove visible cobwebs.",
+          "textEs": "Elimine las telarañas visibles."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-2nd-floor-stairwell-s-l4",
+          "order": 3,
+          "text": "Collect and remove litter.",
+          "textEs": "Recoja y retire la basura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-showroom-service-patio-area",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "F",
+      "name": "Service Patio Area",
+      "order": 5,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-service-patio-area-l1",
+          "order": 0,
+          "text": "Dust tables, chairs, and other furniture.",
+          "textEs": "Sacuda el polvo de mesas, sillas y otros muebles."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-service-patio-area-l2",
+          "order": 1,
+          "text": "Dust and wipe window sills as needed.",
+          "textEs": "Sacuda el polvo y limpie los alféizares de las ventanas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-service-patio-area-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-service-patio-area-l4",
+          "order": 3,
+          "text": "Vacuum area rugs and carpeted floors if applicable.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados si corresponde."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-service-patio-area-l5",
+          "order": 4,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-service-patio-area-l6",
+          "order": 5,
+          "text": "Pressure-wash surfaces as needed.",
+          "textEs": "Lave a presión las superficies según sea necesario."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-showroom-restroom-s",
+      "departmentId": "galpin-motors-ford-showroom",
+      "propertyId": "galpin-motors",
+      "code": "G",
+      "name": "Restroom(s)",
+      "order": 6,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets.",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, los aros de descarga, los desagües y las salidas de desbordamiento."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-l4",
+          "order": 3,
+          "text": "Wipe down baseboards as needed.",
+          "textEs": "Limpie los zócalos según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-showroom-restroom-s-l6",
+          "order": 5,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-service-main-entrance-area-s-black-driveway",
+      "departmentId": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Main Entrance Area(s)-Black Driveway",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-service-main-entrance-area-s-black-driveway-l1",
+          "order": 0,
+          "text": "Use a leaf blower to clear litter and debris from the black driveway.",
+          "textEs": "Use un soplador de hojas para despejar la basura y los residuos de la entrada de asfalto."
+        },
+        {
+          "id": "galpin-motors-ford-service-main-entrance-area-s-black-driveway-l2",
+          "order": 1,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-service-offices-s",
+      "departmentId": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Offices(s)",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-service-offices-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-ford-service-offices-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-service-offices-s-l3",
+          "order": 2,
+          "text": "Gently wipe accessible office furniture surfaces to remove dust, dirt, and smudges without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de los muebles de oficina para eliminar polvo, suciedad y manchas sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-ford-service-offices-s-l4",
+          "order": 3,
+          "text": "Clean glass doors and windows, where applicable.",
+          "textEs": "Limpie las puertas de vidrio y las ventanas, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-service-offices-s-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-service-offices-s-l6",
+          "order": 5,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-ford-service-offices-s-l7",
+          "order": 6,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-service-stairwell-s",
+      "departmentId": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Stairwell(s)",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-service-stairwell-s-l1",
+          "order": 0,
+          "text": "Sweep and damp-mop stairs and landings; spot-clean as needed.",
+          "textEs": "Barra y trapee con un trapeador húmedo las escaleras y descansos; limpie las manchas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-service-stairwell-s-l2",
+          "order": 1,
+          "text": "Wipe handrails and window sills.",
+          "textEs": "Limpie los pasamanos y los alféizares de las ventanas."
+        },
+        {
+          "id": "galpin-motors-ford-service-stairwell-s-l3",
+          "order": 2,
+          "text": "Remove visible cobwebs.",
+          "textEs": "Elimine las telarañas visibles."
+        },
+        {
+          "id": "galpin-motors-ford-service-stairwell-s-l4",
+          "order": 3,
+          "text": "Collect and remove litter.",
+          "textEs": "Recoja y retire la basura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-service-employee-breakroom-outside-area",
+      "departmentId": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Employee Breakroom/Outside Area",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-service-employee-breakroom-outside-area-l1",
+          "order": 0,
+          "text": "Remove crumbs and debris; wipe down tables, chairs, and shelves.",
+          "textEs": "Retire las migas y los residuos; limpie las mesas, las sillas y los estantes."
+        },
+        {
+          "id": "galpin-motors-ford-service-employee-breakroom-outside-area-l2",
+          "order": 1,
+          "text": "Clean and disinfect microwave interiors and exteriors.",
+          "textEs": "Limpie y desinfecte el interior y exterior de los microondas."
+        },
+        {
+          "id": "galpin-motors-ford-service-employee-breakroom-outside-area-l3",
+          "order": 2,
+          "text": "Clean exterior surfaces of refrigerators, electric stoves, countertops, and vending machines, where applicable.",
+          "textEs": "Limpie las superficies exteriores de refrigeradores, estufas eléctricas, mostradores y máquinas expendedoras, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-service-employee-breakroom-outside-area-l4",
+          "order": 3,
+          "text": "Restock paper towels and hand soap as needed; clean dispensers.",
+          "textEs": "Reabastezca las toallas de papel y el jabón de manos según sea necesario; limpie los dispensadores."
+        },
+        {
+          "id": "galpin-motors-ford-service-employee-breakroom-outside-area-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-service-employee-breakroom-outside-area-l6",
+          "order": 5,
+          "text": "Sweep and mop hard-surface floors.",
+          "textEs": "Barra y trapee los pisos de superficie dura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-service-restroom-s",
+      "departmentId": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "code": "E",
+      "name": "Restroom(s)",
+      "order": 4,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-service-restroom-s-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets.",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, los aros de descarga, los desagües y las salidas de desbordamiento."
+        },
+        {
+          "id": "galpin-motors-ford-service-restroom-s-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-ford-service-restroom-s-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-ford-service-restroom-s-l4",
+          "order": 3,
+          "text": "Wipe down baseboards as needed.",
+          "textEs": "Limpie los zócalos según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-service-restroom-s-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-service-restroom-s-l6",
+          "order": 5,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-service-service-conference-area",
+      "departmentId": "galpin-motors-ford-service",
+      "propertyId": "galpin-motors",
+      "code": "F",
+      "name": "Service Conference Area",
+      "order": 5,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-service-service-conference-area-l1",
+          "order": 0,
+          "text": "Dust tables, chairs, and other furniture.",
+          "textEs": "Sacuda el polvo de mesas, sillas y otros muebles."
+        },
+        {
+          "id": "galpin-motors-ford-service-service-conference-area-l2",
+          "order": 1,
+          "text": "Dust and Dust and wipe window sills as needed.",
+          "textEs": "Sacuda el polvo y sacuda el polvo y limpie los alféizares de las ventanas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-service-service-conference-area-l3",
+          "order": 2,
+          "text": "Clean glass doors and windows, where applicable.",
+          "textEs": "Limpie las puertas de vidrio y las ventanas, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-service-service-conference-area-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        },
+        {
+          "id": "galpin-motors-ford-service-service-conference-area-l5",
+          "order": 4,
+          "text": "Vacuum area rugs and carpeted floors if applicable.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados si corresponde."
+        },
+        {
+          "id": "galpin-motors-ford-service-service-conference-area-l6",
+          "order": 5,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-executive-office-executive-offices",
+      "departmentId": "galpin-motors-executive-office",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Executive Offices",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-executive-office-executive-offices-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-executive-office-executive-offices-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-executive-office-executive-offices-l3",
+          "order": 2,
+          "text": "Gently wipe accessible office furniture surfaces to remove dust, dirt, and smudges without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de los muebles de oficina para eliminar polvo, suciedad y manchas sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-executive-office-executive-offices-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-executive-office-executive-offices-l5",
+          "order": 4,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-executive-office-executive-offices-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area",
+      "departmentId": "galpin-motors-executive-office",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Employee Breakroom/Kitchenette Area",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area-l1",
+          "order": 0,
+          "text": "Remove crumbs and debris; wipe down tables, chairs, and shelves.",
+          "textEs": "Retire las migas y los residuos; limpie las mesas, las sillas y los estantes."
+        },
+        {
+          "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area-l2",
+          "order": 1,
+          "text": "Clean and disinfect microwave interiors and exteriors.",
+          "textEs": "Limpie y desinfecte el interior y exterior de los microondas."
+        },
+        {
+          "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area-l3",
+          "order": 2,
+          "text": "Clean exterior surfaces of refrigerators, electric stoves, countertops, and vending machines, where applicable.",
+          "textEs": "Limpie las superficies exteriores de refrigeradores, estufas eléctricas, mostradores y máquinas expendedoras, según corresponda."
+        },
+        {
+          "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area-l4",
+          "order": 3,
+          "text": "Restock paper towels and hand soap as needed; clean dispensers.",
+          "textEs": "Reabastezca las toallas de papel y el jabón de manos según sea necesario; limpie los dispensadores."
+        },
+        {
+          "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-executive-office-employee-breakroom-kitchenette-area-l6",
+          "order": 5,
+          "text": "Sweep and mop hard-surface floors.",
+          "textEs": "Barra y trapee los pisos de superficie dura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-executive-office-restroom-s",
+      "departmentId": "galpin-motors-executive-office",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Restroom(s)",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-executive-office-restroom-s-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets.",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, los aros de descarga, los desagües y las salidas de desbordamiento."
+        },
+        {
+          "id": "galpin-motors-executive-office-restroom-s-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-executive-office-restroom-s-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-executive-office-restroom-s-l4",
+          "order": 3,
+          "text": "Wipe down baseboards as needed.",
+          "textEs": "Limpie los zócalos según sea necesario."
+        },
+        {
+          "id": "galpin-motors-executive-office-restroom-s-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-executive-office-restroom-s-l6",
+          "order": 5,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-executive-office-gym",
+      "departmentId": "galpin-motors-executive-office",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Gym",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-executive-office-gym-l1",
+          "order": 0,
+          "text": "Disinfect gym equipment as requested.",
+          "textEs": "Desinfecte el equipo de gimnasio según se solicite."
+        },
+        {
+          "id": "galpin-motors-executive-office-gym-l2",
+          "order": 1,
+          "text": "Clean drinking fountains.",
+          "textEs": "Limpie los bebederos."
+        },
+        {
+          "id": "galpin-motors-executive-office-gym-l3",
+          "order": 2,
+          "text": "Vacuum and spot-clean all area rugs, all carpet.",
+          "textEs": "Aspire y limpie las manchas de todos los tapetes y de toda la alfombra."
+        },
+        {
+          "id": "galpin-motors-executive-office-gym-l4",
+          "order": 3,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        },
+        {
+          "id": "galpin-motors-executive-office-gym-l5",
+          "order": 4,
+          "text": "Collect and remove litter and replace with a new plastic bag.",
+          "textEs": "Recoja y retire la basura y reemplácela con una bolsa de plástico nueva."
+        },
+        {
+          "id": "galpin-motors-executive-office-gym-l6",
+          "order": 5,
+          "text": "Spot clean glass as well as wipe or dust doorframes.",
+          "textEs": "Limpie las manchas del vidrio, así como también limpie o sacuda el polvo de los marcos de las puertas."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-executive-office-floors",
+      "departmentId": "galpin-motors-executive-office",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Floors",
+      "order": 4,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-executive-office-floors-l1",
+          "order": 0,
+          "text": "Machine-clean carpets/ floors twice yearly.",
+          "textEs": "Limpie con máquina las alfombras/pisos dos veces al año."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-horseless-carriage-the-red-room-conference-area",
+      "departmentId": "galpin-motors-horseless-carriage",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "The Red Room Conference Area",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-horseless-carriage-the-red-room-conference-area-l1",
+          "order": 0,
+          "text": "Dust and wipe accessible furniture, counters, and doors; use a feather duster on lamps.",
+          "textEs": "Sacuda el polvo y limpie los muebles, mostradores y puertas accesibles; use un plumero en las lámparas."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-the-red-room-conference-area-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-the-red-room-conference-area-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-the-red-room-conference-area-l4",
+          "order": 3,
+          "text": "Spot clean entrance doors, windows and wipe down doorknobs (removing fingerprints and smudges).",
+          "textEs": "Limpie las manchas de las puertas de entrada, ventanas y limpie los pomos de las puertas (eliminando huellas dactilares y manchas)."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-the-red-room-conference-area-l5",
+          "order": 4,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-the-red-room-conference-area-l6",
+          "order": 5,
+          "text": "Machine-clean carpets quarterly.",
+          "textEs": "Limpie con máquina las alfombras trimestralmente."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area",
+      "departmentId": "galpin-motors-horseless-carriage",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Horseless Carriage Restaurant Area",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area-l1",
+          "order": 0,
+          "text": "Dust and wipe accessible furniture, counters, and doors; use a feather duster on lamps.",
+          "textEs": "Sacuda el polvo y limpie los muebles, mostradores y puertas accesibles; use un plumero en las lámparas."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area-l2",
+          "order": 1,
+          "text": "Arrange and clean all chairs (booths) properly around tables accordingly (if applicable).",
+          "textEs": "Acomode y limpie adecuadamente todas las sillas (bancas) alrededor de las mesas de manera correspondiente (si corresponde)."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area-l4",
+          "order": 3,
+          "text": "Spot clean entrance doors, windows and wipe down doorknobs (removing fingerprints and smudges).",
+          "textEs": "Limpie las manchas de las puertas de entrada, ventanas y limpie los pomos de las puertas (eliminando huellas dactilares y manchas)."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area-l5",
+          "order": 4,
+          "text": "Sweep and mop to remove spots and spillage from all hard surfaces.",
+          "textEs": "Barra y trapee para eliminar manchas y derrames de todas las superficies duras."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-horseless-carriage-restaurant-area-l6",
+          "order": 5,
+          "text": "Machine-scrub floors quarterly.",
+          "textEs": "Friegue los pisos con máquina trimestralmente."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-horseless-carriage-patio-restaurant-area",
+      "departmentId": "galpin-motors-horseless-carriage",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Patio Restaurant Area",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-horseless-carriage-patio-restaurant-area-l1",
+          "order": 0,
+          "text": "Dust and wipe down furniture, tables and chairs.",
+          "textEs": "Sacuda el polvo y limpie muebles, mesas y sillas."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-patio-restaurant-area-l2",
+          "order": 1,
+          "text": "Arrange and clean all chairs properly around tables accordingly (if applicable).",
+          "textEs": "Acomode y limpie adecuadamente todas las sillas alrededor de las mesas de manera correspondiente (si corresponde)."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-patio-restaurant-area-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-patio-restaurant-area-l4",
+          "order": 3,
+          "text": "Spot clean entrance doors, windows and wipe down doorknobs (removing fingerprints and smudges).",
+          "textEs": "Limpie las manchas de las puertas de entrada, ventanas y limpie los pomos de las puertas (eliminando huellas dactilares y manchas)."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-patio-restaurant-area-l5",
+          "order": 4,
+          "text": "Sweep and mop to remove spots and spillage from all hard surfaces.",
+          "textEs": "Barra y trapee para eliminar manchas y derrames de todas las superficies duras."
+        },
+        {
+          "id": "galpin-motors-horseless-carriage-patio-restaurant-area-l6",
+          "order": 5,
+          "text": "Pressure-wash surfaces as needed.",
+          "textEs": "Lave a presión las superficies según sea necesario."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-main-entrance-area-s",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Main Entrance Area(s)",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-main-entrance-area-s-l1",
+          "order": 0,
+          "text": "Dust and wipe window sills as needed.",
+          "textEs": "Sacuda el polvo y limpie los alféizares de las ventanas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-mustang-building-main-entrance-area-s-l2",
+          "order": 1,
+          "text": "Spot-clean glass entrance doors to remove fingerprints and smudges; dust doorframes and wipe door handles.",
+          "textEs": "Limpie las manchas de las puertas de entrada de vidrio para eliminar huellas dactilares y manchas; sacuda el polvo de los marcos de las puertas y limpie las manijas de las puertas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-main-entrance-area-s-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        },
+        {
+          "id": "galpin-motors-mustang-building-main-entrance-area-s-l4",
+          "order": 3,
+          "text": "Vacuum area rugs and carpeted floors if applicable.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados si corresponde."
+        },
+        {
+          "id": "galpin-motors-mustang-building-main-entrance-area-s-l5",
+          "order": 4,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-administrative-offices-s",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Administrative Offices(s)",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-administrative-offices-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-administrative-offices-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-mustang-building-administrative-offices-s-l3",
+          "order": 2,
+          "text": "Gently wipe accessible office furniture surfaces to remove dust, dirt, and smudges without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de los muebles de oficina para eliminar polvo, suciedad y manchas sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-mustang-building-administrative-offices-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-administrative-offices-s-l5",
+          "order": 4,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-administrative-offices-s-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-restroom-s-inside-and-back-area",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Restroom(s) / Inside and Back Area)",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-restroom-s-inside-and-back-area-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets.",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, los aros de descarga, los desagües y las salidas de desbordamiento."
+        },
+        {
+          "id": "galpin-motors-mustang-building-restroom-s-inside-and-back-area-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-mustang-building-restroom-s-inside-and-back-area-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-mustang-building-restroom-s-inside-and-back-area-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-restroom-s-inside-and-back-area-l5",
+          "order": 4,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-elevator",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Elevator",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-elevator-l1",
+          "order": 0,
+          "text": "Spot clean elevator cab walls, ceiling, and check for unauthorized marks, if possible, without damaging surface (report to management).",
+          "textEs": "Limpie las manchas de las paredes y el techo de la cabina del ascensor, y verifique si hay marcas no autorizadas, de ser posible, sin dañar la superficie (reporte a la administración)."
+        },
+        {
+          "id": "galpin-motors-mustang-building-elevator-l2",
+          "order": 1,
+          "text": "Clean threshold of elevator; ensure there is no dust and debris in between.",
+          "textEs": "Limpie el umbral del ascensor; asegúrese de que no haya polvo ni residuos en medio."
+        },
+        {
+          "id": "galpin-motors-mustang-building-elevator-l3",
+          "order": 2,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-2nd-floor-stairwell-s",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "E",
+      "name": "2nd Floor: Stairwell(s)",
+      "order": 4,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-2nd-floor-stairwell-s-l1",
+          "order": 0,
+          "text": "Sweep and damp-mop stairs and landings; spot-clean as needed.",
+          "textEs": "Barra y trapee con un trapeador húmedo las escaleras y descansos; limpie las manchas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-mustang-building-2nd-floor-stairwell-s-l2",
+          "order": 1,
+          "text": "Wipe handrails and window sills.",
+          "textEs": "Limpie los pasamanos y los alféizares de las ventanas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-2nd-floor-stairwell-s-l3",
+          "order": 2,
+          "text": "Remove visible cobwebs.",
+          "textEs": "Elimine las telarañas visibles."
+        },
+        {
+          "id": "galpin-motors-mustang-building-2nd-floor-stairwell-s-l4",
+          "order": 3,
+          "text": "Collect and remove litter.",
+          "textEs": "Recoja y retire la basura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-mustang-conference-room",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "F",
+      "name": "Mustang Conference room",
+      "order": 5,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-mustang-conference-room-l1",
+          "order": 0,
+          "text": "Dust and wipe accessible furniture, counters, and doors.",
+          "textEs": "Sacuda el polvo y limpie los muebles, mostradores y puertas accesibles."
+        },
+        {
+          "id": "galpin-motors-mustang-building-mustang-conference-room-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-mustang-building-mustang-conference-room-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-mustang-conference-room-l4",
+          "order": 3,
+          "text": "Spot clean entrance doors, windows and wipe down doorknobs (removing fingerprints and smudges).",
+          "textEs": "Limpie las manchas de las puertas de entrada, ventanas y limpie los pomos de las puertas (eliminando huellas dactilares y manchas)."
+        },
+        {
+          "id": "galpin-motors-mustang-building-mustang-conference-room-l5",
+          "order": 4,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        },
+        {
+          "id": "galpin-motors-mustang-building-mustang-conference-room-l6",
+          "order": 5,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-pastry-kitchen",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "G",
+      "name": "Pastry Kitchen",
+      "order": 6,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-pastry-kitchen-l1",
+          "order": 0,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-pastry-kitchen-l2",
+          "order": 1,
+          "text": "Sweep and mop hard-surface floors.",
+          "textEs": "Barra y trapee los pisos de superficie dura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "H",
+      "name": "3rd Floor: HR/Legal-Lobby Area(s)",
+      "order": 7,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l1",
+          "order": 0,
+          "text": "Dust accessible furniture, counters, and desk surfaces.",
+          "textEs": "Sacuda el polvo de los muebles, mostradores y superficies de escritorios accesibles."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l2",
+          "order": 1,
+          "text": "Dust and wipe down shelves.",
+          "textEs": "Sacuda el polvo y limpie los estantes."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l3",
+          "order": 2,
+          "text": "Dust and wipe window sills as needed.",
+          "textEs": "Sacuda el polvo y limpie los alféizares de las ventanas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l4",
+          "order": 3,
+          "text": "Remove crumbs and debris from coffee station; wipe down tables, chairs, and shelves.",
+          "textEs": "Retire las migas y los residuos de la estación de café; limpie las mesas, sillas y estantes."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l5",
+          "order": 4,
+          "text": "Spot-clean glass entrance doors to remove fingerprints and smudges; dust doorframes and wipe door handles.",
+          "textEs": "Limpie las manchas de las puertas de entrada de vidrio para eliminar huellas dactilares y manchas; sacuda el polvo de los marcos de las puertas y limpie las manijas de las puertas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l6",
+          "order": 5,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l7",
+          "order": 6,
+          "text": "Vacuum area rugs and carpeted floors if applicable.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados si corresponde."
+        },
+        {
+          "id": "galpin-motors-mustang-building-3rd-floor-hr-legal-lobby-area-s-l8",
+          "order": 7,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-mustang-building-offices-s",
+      "departmentId": "galpin-motors-mustang-building",
+      "propertyId": "galpin-motors",
+      "code": "I",
+      "name": "Offices(s)",
+      "order": 8,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-mustang-building-offices-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-offices-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-mustang-building-offices-s-l3",
+          "order": 2,
+          "text": "Gently wipe accessible office furniture surfaces to remove dust, dirt, and smudges without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de los muebles de oficina para eliminar polvo, suciedad y manchas sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-mustang-building-offices-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-mustang-building-offices-s-l5",
+          "order": 4,
+          "text": "Spot clean entrance doors, windows and wipe down doorknobs (removing fingerprints and smudges).",
+          "textEs": "Limpie las manchas de las puertas de entrada, ventanas y limpie los pomos de las puertas (eliminando huellas dactilares y manchas)."
+        },
+        {
+          "id": "galpin-motors-mustang-building-offices-s-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-parts-upstairs-employee-breakroom",
+      "departmentId": "galpin-motors-ford-parts",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Upstairs Employee Breakroom",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-parts-upstairs-employee-breakroom-l1",
+          "order": 0,
+          "text": "Remove crumbs and debris; wipe down tables, chairs, and shelves.",
+          "textEs": "Retire las migas y los residuos; limpie las mesas, las sillas y los estantes."
+        },
+        {
+          "id": "galpin-motors-ford-parts-upstairs-employee-breakroom-l2",
+          "order": 1,
+          "text": "Clean and disinfect microwave interiors and exteriors.",
+          "textEs": "Limpie y desinfecte el interior y exterior de los microondas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-upstairs-employee-breakroom-l3",
+          "order": 2,
+          "text": "Clean exterior surfaces of refrigerators, electric stoves, countertops, and vending machines, where applicable.",
+          "textEs": "Limpie las superficies exteriores de refrigeradores, estufas eléctricas, mostradores y máquinas expendedoras, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-parts-upstairs-employee-breakroom-l4",
+          "order": 3,
+          "text": "Restock paper towels and hand soap as needed; clean dispensers.",
+          "textEs": "Reabastezca las toallas de papel y el jabón de manos según sea necesario; limpie los dispensadores."
+        },
+        {
+          "id": "galpin-motors-ford-parts-upstairs-employee-breakroom-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-upstairs-employee-breakroom-l6",
+          "order": 5,
+          "text": "Sweep and mop hard-surface floors.",
+          "textEs": "Barra y trapee los pisos de superficie dura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-parts-offices-s",
+      "departmentId": "galpin-motors-ford-parts",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Offices(s)",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l3",
+          "order": 2,
+          "text": "Gently wipe accessible office furniture surfaces to remove dust, dirt, and smudges without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de los muebles de oficina para eliminar polvo, suciedad y manchas sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l4",
+          "order": 3,
+          "text": "Clean glass doors and windows, where applicable.",
+          "textEs": "Limpie las puertas de vidrio y las ventanas, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l6",
+          "order": 5,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-offices-s-l7",
+          "order": 6,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-parts-stairwell-s",
+      "departmentId": "galpin-motors-ford-parts",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Stairwell(s)",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-parts-stairwell-s-l1",
+          "order": 0,
+          "text": "Sweep and damp-mop stairs and landings; spot-clean as needed.",
+          "textEs": "Barra y trapee con un trapeador húmedo las escaleras y descansos; limpie las manchas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-parts-stairwell-s-l2",
+          "order": 1,
+          "text": "Wipe handrails and window sills.",
+          "textEs": "Limpie los pasamanos y los alféizares de las ventanas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-stairwell-s-l3",
+          "order": 2,
+          "text": "Remove visible cobwebs.",
+          "textEs": "Elimine las telarañas visibles."
+        },
+        {
+          "id": "galpin-motors-ford-parts-stairwell-s-l4",
+          "order": 3,
+          "text": "Collect and remove litter.",
+          "textEs": "Recoja y retire la basura."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-parts-restroom-s",
+      "departmentId": "galpin-motors-ford-parts",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Restroom(s)",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-parts-restroom-s-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets.",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, los aros de descarga, los desagües y las salidas de desbordamiento."
+        },
+        {
+          "id": "galpin-motors-ford-parts-restroom-s-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-ford-parts-restroom-s-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-ford-parts-restroom-s-l4",
+          "order": 3,
+          "text": "Wipe down baseboards as needed.",
+          "textEs": "Limpie los zócalos según sea necesario."
+        },
+        {
+          "id": "galpin-motors-ford-parts-restroom-s-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-parts-restroom-s-l6",
+          "order": 5,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s",
+      "departmentId": "galpin-motors-maintenance-and-it-building",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Administrative Offices(s)/Cubicle Area(s)",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l3",
+          "order": 2,
+          "text": "Gently clean accessible wood, metal, and laminate office furniture surfaces without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de muebles de oficina de madera, metal y laminado sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l5",
+          "order": 4,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-administrative-offices-s-cubicle-area-s-l7",
+          "order": 6,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-maintenance-and-it-building-trash-area",
+      "departmentId": "galpin-motors-maintenance-and-it-building",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Trash Area",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-maintenance-and-it-building-trash-area-l1",
+          "order": 0,
+          "text": "Sweep and clear of any trash and debris.",
+          "textEs": "Barra y despeje cualquier basura y residuos."
+        },
+        {
+          "id": "galpin-motors-maintenance-and-it-building-trash-area-l2",
+          "order": 1,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-advertising-advertising-and-purchasing-area-s",
+      "departmentId": "galpin-motors-advertising",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Advertising and Purchasing Area(s)",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-advertising-advertising-and-purchasing-area-s-l1",
+          "order": 0,
+          "text": "Dust accessible, clear furniture and desk surfaces.",
+          "textEs": "Sacuda el polvo de las superficies accesibles y despejadas de muebles y escritorios."
+        },
+        {
+          "id": "galpin-motors-advertising-advertising-and-purchasing-area-s-l2",
+          "order": 1,
+          "text": "Dust and wipe window sills as needed.",
+          "textEs": "Sacuda el polvo y limpie los alféizares de las ventanas según sea necesario."
+        },
+        {
+          "id": "galpin-motors-advertising-advertising-and-purchasing-area-s-l3",
+          "order": 2,
+          "text": "Spot-clean glass entrance doors to remove fingerprints and smudges; dust doorframes and wipe door handles.",
+          "textEs": "Limpie las manchas de las puertas de entrada de vidrio para eliminar huellas dactilares y manchas; sacuda el polvo de los marcos de las puertas y limpie las manijas de las puertas."
+        },
+        {
+          "id": "galpin-motors-advertising-advertising-and-purchasing-area-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners; return receptacles to their original locations.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas; regrese los recipientes a sus ubicaciones originales."
+        },
+        {
+          "id": "galpin-motors-advertising-advertising-and-purchasing-area-s-l5",
+          "order": 4,
+          "text": "Vacuum area rugs and carpeted floors if applicable.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados si corresponde."
+        },
+        {
+          "id": "galpin-motors-advertising-advertising-and-purchasing-area-s-l6",
+          "order": 5,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-advertising-administrative-offices",
+      "departmentId": "galpin-motors-advertising",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Administrative Offices",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l3",
+          "order": 2,
+          "text": "Gently clean accessible wood, metal, and laminate office furniture surfaces without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de muebles de oficina de madera, metal y laminado sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l5",
+          "order": 4,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        },
+        {
+          "id": "galpin-motors-advertising-administrative-offices-l7",
+          "order": 6,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-advertising-conference-room-s",
+      "departmentId": "galpin-motors-advertising",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Conference room(s)",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-advertising-conference-room-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-advertising-conference-room-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-advertising-conference-room-s-l3",
+          "order": 2,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-advertising-conference-room-s-l4",
+          "order": 3,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-advertising-conference-room-s-l5",
+          "order": 4,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        },
+        {
+          "id": "galpin-motors-advertising-conference-room-s-l6",
+          "order": 5,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s",
+      "departmentId": "galpin-motors-advertising",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Employee Breakroom(s)/Kitchenette(s)",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l1",
+          "order": 0,
+          "text": "Remove crumbs and debris; wipe down tables, chairs, and shelves.",
+          "textEs": "Retire las migas y los residuos; limpie las mesas, las sillas y los estantes."
+        },
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l2",
+          "order": 1,
+          "text": "Clean and disinfect microwave interiors and exteriors.",
+          "textEs": "Limpie y desinfecte el interior y exterior de los microondas."
+        },
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l3",
+          "order": 2,
+          "text": "Clean exterior surfaces of refrigerators, electric stoves, countertops, and vending machines, where applicable.",
+          "textEs": "Limpie las superficies exteriores de refrigeradores, estufas eléctricas, mostradores y máquinas expendedoras, según corresponda."
+        },
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l4",
+          "order": 3,
+          "text": "Clean the refrigerator interior every Friday, as requested by the client.",
+          "textEs": "Limpie el interior del refrigerador todos los viernes, según lo solicitado por el cliente."
+        },
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l5",
+          "order": 4,
+          "text": "Replenish supplies in containers, including paper towels, hand soap, and clean all such container (fill as needed).",
+          "textEs": "Reabastezca los suministros en los recipientes, incluyendo toallas de papel, jabón de manos, y limpie todos esos recipientes (llene según sea necesario)."
+        },
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l6",
+          "order": 5,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-advertising-employee-breakroom-s-kitchenette-s-l7",
+          "order": 6,
+          "text": "Sweep and mop all floors.",
+          "textEs": "Barra y trapee todos los pisos."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-advertising-restroom-s",
+      "departmentId": "galpin-motors-advertising",
+      "propertyId": "galpin-motors",
+      "code": "E",
+      "name": "Restroom(s)",
+      "order": 4,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-advertising-restroom-s-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets (use only client-approved, upscale fragrances; no fruity scents).",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, aros de descarga, desagües y salidas de desbordamiento (use únicamente fragancias elegantes aprobadas por el cliente; nada de aromas frutales)."
+        },
+        {
+          "id": "galpin-motors-advertising-restroom-s-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-advertising-restroom-s-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-advertising-restroom-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-advertising-restroom-s-l5",
+          "order": 4,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s",
+      "departmentId": "galpin-motors-ford-used-cars",
+      "propertyId": "galpin-motors",
+      "code": "A",
+      "name": "Administrative Offices(s)/Cubicle Area(s)",
+      "order": 0,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l1",
+          "order": 0,
+          "text": "Dust and wipe down accessible, clear furniture surfaces.",
+          "textEs": "Sacuda el polvo y limpie las superficies de los muebles que estén accesibles y despejadas."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l2",
+          "order": 1,
+          "text": "Return chairs to their proper positions around tables and desks, where applicable.",
+          "textEs": "Regrese las sillas a sus posiciones adecuadas alrededor de las mesas y escritorios, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l3",
+          "order": 2,
+          "text": "Gently clean accessible wood, metal, and laminate office furniture surfaces without moving paperwork.",
+          "textEs": "Limpie suavemente las superficies accesibles de muebles de oficina de madera, metal y laminado sin mover documentos."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l5",
+          "order": 4,
+          "text": "Spot-clean entrance doors and wipe door handles to remove fingerprints and smudges.",
+          "textEs": "Limpie las manchas de las puertas de entrada y limpie las manijas de las puertas para eliminar huellas dactilares y manchas."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l6",
+          "order": 5,
+          "text": "Vacuum area rugs and carpeted floors.",
+          "textEs": "Aspire los tapetes y los pisos alfombrados."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-administrative-offices-s-cubicle-area-s-l7",
+          "order": 6,
+          "text": "Dust-mop hard floors with an untreated mop, then damp-mop to remove spots and spills.",
+          "textEs": "Pase el mopa para polvo a los pisos duros con un mopa sin tratar, luego pase el trapeador húmedo para eliminar manchas y derrames."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-used-cars-trash-area",
+      "departmentId": "galpin-motors-ford-used-cars",
+      "propertyId": "galpin-motors",
+      "code": "B",
+      "name": "Trash Area",
+      "order": 1,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-used-cars-trash-area-l1",
+          "order": 0,
+          "text": "Sweep and clear of any trash and debris.",
+          "textEs": "Barra y despeje cualquier basura y residuos."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-trash-area-l2",
+          "order": 1,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-used-cars-restrooms",
+      "departmentId": "galpin-motors-ford-used-cars",
+      "propertyId": "galpin-motors",
+      "code": "C",
+      "name": "Restrooms",
+      "order": 2,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-used-cars-restrooms-l1",
+          "order": 0,
+          "text": "Clean, sanitize, and polish restroom fixtures, including areas beneath fixture rims and exposed chrome-plated plumbing, flush rings, drains, and overflow outlets (use only client-approved, upscale fragrances; no fruity scents).",
+          "textEs": "Limpie, desinfecte y pula los accesorios del baño, incluidas las áreas debajo de los bordes de los accesorios y la plomería cromada expuesta, aros de descarga, desagües y salidas de desbordamiento (use únicamente fragancias elegantes aprobadas por el cliente; nada de aromas frutales)."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-restrooms-l2",
+          "order": 1,
+          "text": "Restock restroom dispensers with paper towels, toilet paper, hand soap, and sanitary products, as applicable; wipe dispensers clean.",
+          "textEs": "Reabastezca los dispensadores del baño con toallas de papel, papel higiénico, jabón de manos y productos sanitarios, según corresponda; limpie los dispensadores dejándolos limpios."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-restrooms-l3",
+          "order": 2,
+          "text": "Clean and polish glass surfaces.",
+          "textEs": "Limpie y pula las superficies de vidrio."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-restrooms-l4",
+          "order": 3,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-restrooms-l5",
+          "order": 4,
+          "text": "Sweep and mop all restroom floors.",
+          "textEs": "Barra y trapee todos los pisos de los baños."
+        }
+      ],
+      "manualStatus": "none"
+    },
+    {
+      "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area",
+      "departmentId": "galpin-motors-ford-used-cars",
+      "propertyId": "galpin-motors",
+      "code": "D",
+      "name": "Employee Breakroom/Kitchenette Area",
+      "order": 3,
+      "scopeLines": [
+        {
+          "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area-l1",
+          "order": 0,
+          "text": "Remove crumbs and debris; wipe down tables, chairs, and shelves.",
+          "textEs": "Retire las migas y los residuos; limpie las mesas, las sillas y los estantes."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area-l2",
+          "order": 1,
+          "text": "Clean and disinfect microwave interiors and exteriors.",
+          "textEs": "Limpie y desinfecte el interior y exterior de los microondas."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area-l3",
+          "order": 2,
+          "text": "Clean exterior surfaces of refrigerators, electric stoves, countertops, and vending machines, where applicable.",
+          "textEs": "Limpie las superficies exteriores de refrigeradores, estufas eléctricas, mostradores y máquinas expendedoras, según corresponda."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area-l4",
+          "order": 3,
+          "text": "Restock paper towels and hand soap as needed; clean dispensers.",
+          "textEs": "Reabastezca las toallas de papel y el jabón de manos según sea necesario; limpie los dispensadores."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area-l5",
+          "order": 4,
+          "text": "Empty waste receptacles and replace liners.",
+          "textEs": "Vacíe los recipientes de basura y reemplace las bolsas."
+        },
+        {
+          "id": "galpin-motors-ford-used-cars-employee-breakroom-kitchenette-area-l6",
+          "order": 5,
+          "text": "Sweep and mop hard-surface floors.",
+          "textEs": "Barra y trapee los pisos de superficie dura."
+        }
+      ],
+      "manualStatus": "none"
+    }
+  ]
+}
