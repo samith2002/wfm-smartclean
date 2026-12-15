@@ -55,17 +55,25 @@ These do not exercise Firestore, Cloud Storage, Gemini or the app's screens. For
 
 ## Testing the app on emulators
 
-Start `npm run mobile` (it needs a terminal; with `CI=1` file watching is off and new routes are not picked up). The app runs in Expo Go, so open a screen directly with a link, replacing `<lan-ip>`:
+Start `npm run mobile` (it needs a terminal; with `CI=1` file watching is off and new routes are not picked up). The app runs in Expo Go. Two helpers in `scripts/emulator` drive it:
 
 ```bash
-URL='exp://<lan-ip>:8081/--/properties?__expo_disable_fab=1&__expo_disable_auto_launch=1&__expo_disable_onboarding=1'
-adb shell "am start -W -a android.intent.action.VIEW -d '${URL//&/\\&}' host.exp.exponent"
-xcrun simctl openurl booted "$URL"
+scripts/emulator/open-screen.sh /properties            # open a screen on both emulators
+scripts/emulator/open-screen.sh /drafts android        # or only android / ios
+
+scripts/emulator/android-ui.py ids                     # testIDs on screen
+scripts/emulator/android-ui.py texts                   # visible text
+scripts/emulator/android-ui.py tap add-property        # tap by testID
+scripts/emulator/android-ui.py tap-text "Back"         # tap by visible text
+scripts/emulator/android-ui.py type "Ground floor"     # type into the focused field
+scripts/emulator/android-ui.py screenshot /tmp/a.png
 ```
 
-- **Android:** find controls with `adb shell uiautomator dump` (each `testID` appears as a `resource-id`) and tap with `adb shell input tap`. Screenshot with `adb exec-out screencap -p`.
-- **iOS simulator:** links and `xcrun simctl io booted screenshot` work, but there is no command-line tap, so say so when a flow was only checked on Android.
+- They find `adb` on `PATH` or under `$ANDROID_HOME`, and the dev server at this machine's LAN address (override with `EXPO_HOST`).
+- **Android** can be driven fully. Tap a field before `type`.
+- **iOS simulator:** `open-screen.sh` and `xcrun simctl io booted screenshot <file>` work, but there is no command-line tap, so say so when a flow was only checked on Android.
 - The role is chosen on the first screen and saved on the device. Manager-only and supervisor-only controls stay hidden until that role is picked there.
+- The app talks to the shared live database unless `apps/mobile/.env.local` is removed. Do not save test data through the app without saying so.
 
 ## Git
 

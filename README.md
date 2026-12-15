@@ -170,6 +170,7 @@ packages/
   shared/                  zod schemas and types shared by the API and the app
 scripts/
   deploy-api.sh            Deploys the API to Cloud Run
+  emulator/                Helpers that open screens and tap in the emulators
 Dockerfile                 API image, built from the repository root
 ```
 
