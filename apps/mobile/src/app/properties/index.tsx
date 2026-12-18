@@ -55,6 +55,15 @@ export default function PropertiesScreen() {
           onPress={() => router.push('/walkthroughs')}
         />
       ) : null}
+      {role !== 'employee' ? (
+        <Button
+          label={strings.issues.title}
+          variant="secondary"
+          icon="alert-circle-outline"
+          testID="reported-problems"
+          onPress={() => router.push('/issues')}
+        />
+      ) : null}
     </Screen>
   );
 }

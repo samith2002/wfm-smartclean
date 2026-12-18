@@ -6,7 +6,7 @@ import { apiImageSource } from '@/api/client';
 import { Icon } from '@/components/icon';
 import { colors, radii, spacing, typography } from '@/theme/tokens';
 
-function sourceFor(photo: ManualPhoto) {
+export function photoSource(photo: ManualPhoto) {
   return apiImageSource(
     `/v1/walkthroughs/${encodeURIComponent(photo.walkthroughId)}/photos/${encodeURIComponent(photo.id)}`,
   );
@@ -43,7 +43,7 @@ export function PhotoGallery(props: {
       {photos.map((photo, index) => (
         <View key={photo.id} style={[styles.frame, photos.length === 1 && styles.frameSingle]}>
           <Image
-            source={sourceFor(photo)}
+            source={photoSource(photo)}
             style={styles.image}
             contentFit="cover"
             transition={150}

@@ -78,13 +78,19 @@ export class DraftService {
     };
 
     const { content } = draft;
+    const knownPhotoIds = new Set(content.photos.map((photo) => photo.id));
+    const keptPhotoIds = new Set(request.photoIds.filter((id) => knownPhotoIds.has(id)));
     const steps = request.steps.map((edit) => {
       const step = content.steps.find((candidate) => candidate.id === edit.id);
       if (!step) throw new BadRequestError(`Unknown step "${edit.id}"`);
+      const unknownPhoto = edit.photoIds.find((id) => !knownPhotoIds.has(id));
+      if (unknownPhoto !== undefined) throw new BadRequestError(`Unknown photo "${unknownPhoto}"`);
       return {
         ...step,
         title: localize(edit.title, step.title),
         detail: localize(edit.detail, step.detail),
+        // A photo the manager removed from the draft also leaves every step it was attached to.
+        photoIds: [...new Set(edit.photoIds)].filter((id) => keptPhotoIds.has(id)),
       };
     });
     const editNotes = (
@@ -123,7 +129,7 @@ export class DraftService {
         steps: steps.map((step, order) => ({ ...step, order })),
         warnings,
         accessNotes,
-        photos: content.photos.filter((photo) => request.photoIds.includes(photo.id)),
+        photos: content.photos.filter((photo) => keptPhotoIds.has(photo.id)),
       },
       scopeLinesNotCovered: uncoveredScopeLines(area, steps),
     };

@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { colors, MIN_TOUCH_TARGET, radii, spacing, typography } from '@/theme/tokens';
@@ -14,6 +15,8 @@ export function Checklist(props: {
   items: readonly ChecklistItem[];
   checkedIds: ReadonlySet<string>;
   onToggle: (id: string) => void;
+  /** Extra content shown under a task, such as its photos. Not part of the tap target. */
+  renderItemExtra?: (id: string) => ReactNode;
 }) {
   const done = props.items.filter((item) => props.checkedIds.has(item.id)).length;
   const total = props.items.length;
@@ -44,31 +47,34 @@ export function Checklist(props: {
       <View>
         {props.items.map((item, index) => {
           const checked = props.checkedIds.has(item.id);
+          const extra = props.renderItemExtra?.(item.id);
           return (
-            <Pressable
-              key={item.id}
-              onPress={() => props.onToggle(item.id)}
-              accessibilityRole="checkbox"
-              accessibilityState={{ checked }}
-              testID={`task-${index}`}
-              style={[styles.item, index > 0 && styles.itemDivider]}
-            >
-              <View style={[styles.box, checked && styles.boxChecked]}>
-                {checked ? <Icon name="checkmark" size={16} color={colors.onBrand} /> : null}
-              </View>
-              <View style={styles.itemTexts}>
-                <Text
-                  style={[
-                    styles.itemText,
-                    item.detail ? styles.itemTextStrong : null,
-                    checked && styles.itemTextChecked,
-                  ]}
-                >
-                  {item.text}
-                </Text>
-                {item.detail ? <Text style={styles.itemDetail}>{item.detail}</Text> : null}
-              </View>
-            </Pressable>
+            <View key={item.id} style={index > 0 && styles.itemDivider}>
+              <Pressable
+                onPress={() => props.onToggle(item.id)}
+                accessibilityRole="checkbox"
+                accessibilityState={{ checked }}
+                testID={`task-${index}`}
+                style={styles.item}
+              >
+                <View style={[styles.box, checked && styles.boxChecked]}>
+                  {checked ? <Icon name="checkmark" size={16} color={colors.onBrand} /> : null}
+                </View>
+                <View style={styles.itemTexts}>
+                  <Text
+                    style={[
+                      styles.itemText,
+                      item.detail ? styles.itemTextStrong : null,
+                      checked && styles.itemTextChecked,
+                    ]}
+                  >
+                    {item.text}
+                  </Text>
+                  {item.detail ? <Text style={styles.itemDetail}>{item.detail}</Text> : null}
+                </View>
+              </Pressable>
+              {extra ? <View style={styles.itemExtra}>{extra}</View> : null}
+            </View>
           );
         })}
       </View>
@@ -98,6 +104,7 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.md,
   },
   itemDivider: { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.border },
+  itemExtra: { paddingLeft: 26 + spacing.md, paddingBottom: spacing.md },
   box: {
     width: 26,
     height: 26,

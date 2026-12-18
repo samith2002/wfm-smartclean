@@ -4,6 +4,8 @@ import type { Hono } from 'hono';
 import type { AiManualDraft, WalkthroughAi } from '../src/ai/walkthrough-ai';
 import { createApp } from '../src/app';
 import { loadConfig } from '../src/config';
+import { InMemoryIssueRepository } from '../src/repositories/in-memory-issue-repository';
+import { InMemorySiteInfoRepository } from '../src/repositories/in-memory-site-info-repository';
 import { InMemoryManualRepository } from '../src/repositories/in-memory-manual-repository';
 import { InMemoryPropertyRepository } from '../src/repositories/in-memory-property-repository';
 import { InMemoryWalkthroughRepository } from '../src/repositories/in-memory-walkthrough-repository';
@@ -73,6 +75,8 @@ export type TestHarness = {
   app: Hono;
   ai: FakeWalkthroughAi;
   media: InMemoryMediaStorage;
+  /** Moves the clock the app reads forward, so records made one after another sort predictably. */
+  advanceClock: (milliseconds: number) => void;
   /** Resolves once every background processing run started so far has finished. */
   settle: () => Promise<void>;
 };
@@ -82,17 +86,29 @@ export function createTestHarness(env: Record<string, string> = {}): TestHarness
   const media = new InMemoryMediaStorage();
   const tasks: Promise<void>[] = [];
   let nextId = 1;
+  let clockMs = Date.parse('2026-12-16T10:00:00.000Z');
   const app = createApp({
     config: loadConfig({ NODE_ENV: 'test', ...env }),
     propertyRepository: new InMemoryPropertyRepository(loadSeeds()),
     walkthroughRepository: new InMemoryWalkthroughRepository(),
     manualRepository: new InMemoryManualRepository(),
+    issueRepository: new InMemoryIssueRepository(),
+    siteInfoRepository: new InMemorySiteInfoRepository(),
     mediaStorage: media,
     walkthroughAi: ai,
     onBackgroundTask: (task) => tasks.push(task),
+    now: () => new Date(clockMs),
     newId: () => `id-${nextId++}`,
   });
-  return { app, ai, media, settle: async () => void (await Promise.all(tasks)) };
+  return {
+    app,
+    ai,
+    media,
+    advanceClock: (milliseconds) => {
+      clockMs += milliseconds;
+    },
+    settle: async () => void (await Promise.all(tasks)),
+  };
 }
 
 export function createTestApp(): Hono {

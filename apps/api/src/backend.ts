@@ -7,9 +7,13 @@ import { UnavailableWalkthroughAi } from './ai/unavailable-walkthrough-ai';
 import { VertexGeminiClient } from './ai/vertex-gemini-client';
 import type { AppDependencies } from './app';
 import type { GcpConfig } from './config';
+import { FirestoreIssueRepository } from './repositories/firestore-issue-repository';
+import { FirestoreSiteInfoRepository } from './repositories/firestore-site-info-repository';
 import { FirestoreManualRepository } from './repositories/firestore-manual-repository';
 import { FirestorePropertyRepository } from './repositories/firestore-property-repository';
 import { FirestoreWalkthroughRepository } from './repositories/firestore-walkthrough-repository';
+import { InMemoryIssueRepository } from './repositories/in-memory-issue-repository';
+import { InMemorySiteInfoRepository } from './repositories/in-memory-site-info-repository';
 import { InMemoryManualRepository } from './repositories/in-memory-manual-repository';
 import { InMemoryPropertyRepository } from './repositories/in-memory-property-repository';
 import { InMemoryWalkthroughRepository } from './repositories/in-memory-walkthrough-repository';
@@ -22,6 +26,8 @@ type Backend = Pick<
   | 'propertyRepository'
   | 'walkthroughRepository'
   | 'manualRepository'
+  | 'issueRepository'
+  | 'siteInfoRepository'
   | 'mediaStorage'
   | 'walkthroughAi'
 >;
@@ -35,6 +41,8 @@ export function createMemoryBackend(): Backend {
     propertyRepository: new InMemoryPropertyRepository(loadSeeds()),
     walkthroughRepository: new InMemoryWalkthroughRepository(),
     manualRepository: new InMemoryManualRepository(),
+    issueRepository: new InMemoryIssueRepository(),
+    siteInfoRepository: new InMemorySiteInfoRepository(),
     mediaStorage: new InMemoryMediaStorage(),
     walkthroughAi: new UnavailableWalkthroughAi(),
   };
@@ -64,6 +72,8 @@ export function createGcpBackend(gcp: GcpConfig): Backend {
     propertyRepository: new FirestorePropertyRepository(firestore),
     walkthroughRepository: new FirestoreWalkthroughRepository(firestore),
     manualRepository: new FirestoreManualRepository(firestore),
+    issueRepository: new FirestoreIssueRepository(firestore),
+    siteInfoRepository: new FirestoreSiteInfoRepository(firestore),
     mediaStorage: new GcsMediaStorage(storage, gcp.mediaBucket),
     walkthroughAi: new GeminiWalkthroughAi(gemini),
   };

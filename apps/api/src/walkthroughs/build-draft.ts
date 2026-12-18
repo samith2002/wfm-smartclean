@@ -45,6 +45,7 @@ export function buildDraft(input: {
       title: step.title,
       detail: step.detail,
       scopeLineIds,
+      photoIds: [],
       sourceTimestampSeconds: step.sourceTimestampSeconds,
     });
   }

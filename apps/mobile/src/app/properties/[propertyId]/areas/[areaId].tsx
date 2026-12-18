@@ -1,4 +1,4 @@
-import type { Area, Language, ManualContent, PublishedManual } from '@wfm/shared';
+import type { Area, Language, ManualContent, ManualPhoto, PublishedManual } from '@wfm/shared';
 import { router, useLocalSearchParams } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -16,9 +16,19 @@ import { useChecklist } from '@/features/checklist/use-checklist';
 import { pick } from '@/features/manual/format';
 import { ManualNotes } from '@/features/manual/manual-notes';
 import { PhotoGallery } from '@/features/manual/photo-gallery';
+import { StepPhotos } from '@/features/manual/step-photos';
 import { useReadAloud } from '@/features/speech/use-read-aloud';
 import { useSession } from '@/session/session-context';
 import { colors, spacing, typography } from '@/theme/tokens';
+
+/** The reference photos a manager attached to one step, in the order they were attached. */
+function photosForStep(manual: ManualContent | null, stepId: string): ManualPhoto[] {
+  const step = manual?.steps.find((candidate) => candidate.id === stepId);
+  if (!manual || !step) return [];
+  return step.photoIds
+    .map((id) => manual.photos.find((photo) => photo.id === id))
+    .filter((photo): photo is ManualPhoto => photo !== undefined);
+}
 
 function scopeLineText(line: Area['scopeLines'][number], language: Language): string {
   return language === 'es' ? (line.textEs ?? line.text) : line.text;
@@ -159,6 +169,16 @@ function AreaInstructions(props: {
         items={items}
         checkedIds={checkedIds}
         onToggle={toggle}
+        renderItemExtra={(id) => {
+          const photos = photosForStep(manual, id);
+          return photos.length === 0 ? null : (
+            <StepPhotos
+              photos={photos}
+              label={strings.photos.position}
+              testID={`step-photos-${id}`}
+            />
+          );
+        }}
       />
 
       {manual && manual.accessNotes.length > 0 ? (
@@ -177,6 +197,19 @@ function AreaInstructions(props: {
         <Text style={styles.footnote}>{strings.area.translationPending}</Text>
       ) : null}
       {spanishShown ? <Text style={styles.footnote}>{strings.area.machineTranslated}</Text> : null}
+
+      <Button
+        label={strings.issues.reportButton}
+        variant="secondary"
+        icon="alert-circle-outline"
+        testID="report-problem"
+        onPress={() =>
+          router.push({
+            pathname: '/issues/new',
+            params: { propertyId: area.propertyId, areaId: area.id },
+          })
+        }
+      />
 
       {role === 'supervisor' ? (
         <Button
