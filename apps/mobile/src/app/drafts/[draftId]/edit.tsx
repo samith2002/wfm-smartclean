@@ -12,6 +12,7 @@ import { Screen } from '@/components/screen';
 import { Section } from '@/components/section';
 import { TextField } from '@/components/text-field';
 import { PhotoGallery } from '@/features/manual/photo-gallery';
+import { StepPhotoPicker } from '@/features/manual/step-photos';
 import { useSession } from '@/session/session-context';
 import { colors, MIN_TOUCH_TARGET, spacing, typography } from '@/theme/tokens';
 
@@ -39,6 +40,7 @@ function toForm({ content }: GetDraftResponse['draft'], language: Language): For
       id: step.id,
       title: step.title[language],
       detail: step.detail[language],
+      photoIds: step.photoIds,
     })),
     warnings: notes(content.warnings),
     accessNotes: notes(content.accessNotes),
@@ -107,6 +109,19 @@ function DraftEditForm({ data }: { data: GetDraftResponse }) {
   const update = (patch: Partial<Form>) => setForm((current) => ({ ...current, ...patch }));
   const editStep = (id: string, patch: Partial<Form['steps'][number]>) =>
     update({ steps: form.steps.map((step) => (step.id === id ? { ...step, ...patch } : step)) });
+  const toggleStepPhoto = (stepId: string, photoId: string) =>
+    update({
+      steps: form.steps.map((step) =>
+        step.id !== stepId
+          ? step
+          : {
+              ...step,
+              photoIds: step.photoIds.includes(photoId)
+                ? step.photoIds.filter((id) => id !== photoId)
+                : [...step.photoIds, photoId],
+            },
+      ),
+    });
   const editNote = (key: 'warnings' | 'accessNotes', id: string, text: string) =>
     update({ [key]: form[key].map((note) => (note.id === id ? { ...note, text } : note)) });
 
@@ -200,6 +215,19 @@ function DraftEditForm({ data }: { data: GetDraftResponse }) {
             multiline
             onChangeText={(detail) => editStep(step.id, { detail })}
           />
+          {draft.content.photos.some((photo) => form.photoIds.includes(photo.id)) ? (
+            <View style={styles.item}>
+              <Text style={styles.photoLabel}>{strings.photos.stepPhotos}</Text>
+              <StepPhotoPicker
+                photos={draft.content.photos.filter((photo) => form.photoIds.includes(photo.id))}
+                selectedIds={step.photoIds}
+                onToggle={(photoId) => toggleStepPhoto(step.id, photoId)}
+                attachLabel={strings.photos.attach}
+                detachLabel={strings.photos.detach}
+                testID={`step-photo-picker-${index}`}
+              />
+            </View>
+          ) : null}
           <RemoveButton
             label={strings.edit.removeStep}
             testID={`remove-step-${index}`}
@@ -219,7 +247,14 @@ function DraftEditForm({ data }: { data: GetDraftResponse }) {
             photoLabel={strings.photos.position}
             removeLabel={strings.photos.remove}
             onRemove={(photoId) =>
-              update({ photoIds: form.photoIds.filter((id) => id !== photoId) })
+              update({
+                photoIds: form.photoIds.filter((id) => id !== photoId),
+                // A removed photo also leaves any step it was attached to.
+                steps: form.steps.map((step) => ({
+                  ...step,
+                  photoIds: step.photoIds.filter((id) => id !== photoId),
+                })),
+              })
             }
           />
         </Section>
@@ -254,4 +289,5 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   removeText: { ...typography.caption, fontWeight: '600', color: colors.danger },
+  photoLabel: { ...typography.label, color: colors.textSecondary },
 });

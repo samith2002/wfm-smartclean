@@ -1,10 +1,10 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { createWalkthroughResponseSchema, walkthroughResponseSchema } from '@wfm/shared';
-import { File } from 'expo-file-system';
 import { useState } from 'react';
 
 import { apiPost } from '@/api/client';
 import { queryKeys } from '@/api/queries';
+import { putFile, type Upload } from '@/features/upload/put-file';
 
 import type { Photo, Recording } from './pick-recording';
 
@@ -14,20 +14,6 @@ type UploadInput = Readonly<{
   recording: Recording;
   photos: readonly Photo[];
 }>;
-
-type Upload = Readonly<{ uri: string; contentType: string; sizeBytes: number; url: string }>;
-
-/** PUTs one file straight to storage, reporting how many of its bytes have been sent. */
-async function putFile(upload: Upload, onBytesSent: (bytes: number) => void): Promise<boolean> {
-  const result = await new File(upload.uri).upload(upload.url, {
-    httpMethod: 'PUT',
-    mimeType: upload.contentType,
-    headers: { 'Content-Type': upload.contentType },
-    sessionType: 'foreground',
-    onProgress: ({ bytesSent }) => onBytesSent(bytesSent),
-  });
-  return result.status >= 200 && result.status < 300;
-}
 
 /**
  * Sends a walkthrough for processing in three steps:

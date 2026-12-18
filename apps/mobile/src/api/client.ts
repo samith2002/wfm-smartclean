@@ -28,7 +28,7 @@ const FAILURE_BY_STATUS: Partial<Record<number, ApiFailureKind>> = {
  * Every response is checked at the boundary so screens only ever see well-formed data.
  */
 async function apiRequest<Schema extends z.ZodType>(
-  method: 'GET' | 'POST' | 'PUT',
+  method: 'GET' | 'POST' | 'PUT' | 'DELETE',
   path: string,
   schema: Schema,
   options: { body?: unknown; signal?: AbortSignal | undefined; timeoutMs?: number } = {},
@@ -92,6 +92,13 @@ export function apiPut<Schema extends z.ZodType>(
   body: unknown,
 ): Promise<z.infer<Schema>> {
   return apiRequest('PUT', path, schema, { body });
+}
+
+export function apiDelete<Schema extends z.ZodType>(
+  path: string,
+  schema: Schema,
+): Promise<z.infer<Schema>> {
+  return apiRequest('DELETE', path, schema, {});
 }
 
 /** Address and headers for an image the API serves, in the shape image components expect. */

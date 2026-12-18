@@ -15,6 +15,8 @@ export const manualStepSchema = z.object({
   detail: localizedTextSchema,
   /** Contract scope lines this step carries out. Never empty. */
   scopeLineIds: z.array(z.string().min(1)).min(1),
+  /** Reference photos shown under this step. Each id is one of the manual's `photos`. */
+  photoIds: z.array(z.string().min(1)).default([]),
   sourceTimestampSeconds: sourceTimestampSchema,
 });
 export type ManualStep = z.infer<typeof manualStepSchema>;

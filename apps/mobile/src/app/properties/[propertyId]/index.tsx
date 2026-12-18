@@ -42,6 +42,34 @@ export default function DepartmentsScreen() {
           )
         }
       </QueryState>
+      {query.data ? (
+        <>
+          <Button
+            label={strings.siteInfo.equipmentTitle}
+            variant="secondary"
+            icon="construct-outline"
+            testID="open-equipment"
+            onPress={() =>
+              router.push({
+                pathname: '/properties/[propertyId]/equipment',
+                params: { propertyId },
+              })
+            }
+          />
+          <Button
+            label={strings.siteInfo.accessTitle}
+            variant="secondary"
+            icon="key-outline"
+            testID="open-access-codes"
+            onPress={() =>
+              router.push({
+                pathname: '/properties/[propertyId]/access-codes',
+                params: { propertyId },
+              })
+            }
+          />
+        </>
+      ) : null}
       {role === 'manager' && query.data ? (
         <Button
           label={strings.sites.addDepartment}

@@ -60,6 +60,13 @@ export default function DraftsInboxScreen() {
         testID="browse-properties"
         onPress={() => router.push('/properties')}
       />
+      <Button
+        label={strings.issues.title}
+        variant="secondary"
+        icon="alert-circle-outline"
+        testID="reported-problems"
+        onPress={() => router.push('/issues')}
+      />
     </Screen>
   );
 }

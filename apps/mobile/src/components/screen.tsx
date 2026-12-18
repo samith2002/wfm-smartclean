@@ -10,7 +10,7 @@ import { AppHeader } from './app-header';
 import { Icon } from './icon';
 
 type ScreenProps = {
-  /** Trail shown above the title, e.g. ["Galpin Motors", "Ford Showroom"]. */
+  /** Trail shown above the title, e.g. ["Sample Site", "Main Lobby"]. */
   breadcrumb?: readonly string[];
   title?: string | undefined;
   subtitle?: string;

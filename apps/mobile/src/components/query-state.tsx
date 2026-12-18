@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { ApiRequestError } from '@/api/client';
+import { getApiBaseUrl } from '@/config/env';
 import type { Strings } from '@/i18n/strings';
 import { useSession } from '@/session/session-context';
 import { colors, MIN_TOUCH_TARGET, radii, spacing } from '@/theme/tokens';
@@ -32,6 +33,12 @@ export function QueryState<Data>(props: {
     return (
       <View style={styles.box} accessibilityRole="alert">
         <Text style={styles.errorText}>{messageFor(query.error, strings)}</Text>
+        {__DEV__ ? (
+          // Development builds only: shows which server the app is calling (never the key).
+          <Text style={styles.devHint} selectable>
+            {`Server: ${getApiBaseUrl()}`}
+          </Text>
+        ) : null}
         <Pressable
           onPress={() => void query.refetch()}
           accessibilityRole="button"
@@ -55,6 +62,7 @@ export function QueryState<Data>(props: {
 const styles = StyleSheet.create({
   box: { alignItems: 'center', gap: spacing.md, paddingVertical: spacing.xxl },
   loadingText: { color: colors.textSecondary, fontSize: 14 },
+  devHint: { color: colors.textSecondary, fontSize: 12, textAlign: 'center' },
   errorText: { color: colors.text, fontSize: 15, textAlign: 'center' },
   retry: {
     minHeight: MIN_TOUCH_TARGET,

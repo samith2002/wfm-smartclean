@@ -1,25 +1,35 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import {
+  accessCodeResponseSchema,
+  type CreateAccessCodeRequest,
   type CreateAreaRequest,
   createAreaResponseSchema,
+  type CreateEquipmentRequest,
+  deletedResponseSchema,
+  equipmentResponseSchema,
+  listAccessCodesResponseSchema,
+  listEquipmentResponseSchema,
   createDepartmentResponseSchema,
   createPropertyResponseSchema,
   type DraftStatus,
   type EditDraftRequest,
   getAreaResponseSchema,
   getDraftResponseSchema,
+  type IssueStatus,
   listAreasResponseSchema,
   listDepartmentsResponseSchema,
   listDraftsResponseSchema,
+  listIssuesResponseSchema,
   listPropertiesResponseSchema,
   listWalkthroughsResponseSchema,
   type ReviewDraftRequest,
+  resolveIssueResponseSchema,
   reviewDraftResponseSchema,
   walkthroughResponseSchema,
   type WalkthroughStatus,
 } from '@wfm/shared';
 
-import { apiGet, apiPost, apiPut } from './client';
+import { apiDelete, apiGet, apiPost, apiPut } from './client';
 
 const seg = encodeURIComponent;
 
@@ -36,6 +46,10 @@ export const queryKeys = {
   drafts: ['drafts'] as const,
   draftList: (status: DraftStatus | 'all') => ['drafts', 'list', status] as const,
   draft: (draftId: string) => ['drafts', 'detail', draftId] as const,
+  equipment: (propertyId: string) => ['properties', propertyId, 'equipment'] as const,
+  accessCodes: (propertyId: string) => ['properties', propertyId, 'access-codes'] as const,
+  issues: ['issues'] as const,
+  issueList: (status: IssueStatus | 'all') => ['issues', 'list', status] as const,
 };
 
 export function useProperties() {
@@ -191,5 +205,93 @@ export function useCreateArea(propertyId: string, departmentId: string) {
         CREATE_AREA_TIMEOUT_MS,
       ),
     onSuccess: refresh,
+  });
+}
+
+/** Reported problems, newest first. */
+export function useIssues(status?: IssueStatus) {
+  return useQuery({
+    queryKey: queryKeys.issueList(status ?? 'all'),
+    queryFn: ({ signal }) =>
+      apiGet(
+        status ? `/v1/issues?status=${seg(status)}` : '/v1/issues',
+        listIssuesResponseSchema,
+        signal,
+      ),
+    staleTime: 0,
+  });
+}
+
+/** Marks a reported problem as fixed, then refreshes the lists. */
+export function useResolveIssue() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (issueId: string) =>
+      apiPost(`/v1/issues/${seg(issueId)}/resolve`, resolveIssueResponseSchema),
+    onSettled: () => queryClient.invalidateQueries({ queryKey: queryKeys.issues }),
+  });
+}
+
+/** Equipment kept at a property. */
+export function useEquipment(propertyId: string) {
+  return useQuery({
+    queryKey: queryKeys.equipment(propertyId),
+    queryFn: ({ signal }) =>
+      apiGet(`/v1/properties/${seg(propertyId)}/equipment`, listEquipmentResponseSchema, signal),
+  });
+}
+
+export function useAddEquipment(propertyId: string) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (request: CreateEquipmentRequest) =>
+      apiPost(`/v1/properties/${seg(propertyId)}/equipment`, equipmentResponseSchema, request),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.equipment(propertyId) }),
+  });
+}
+
+export function useDeleteEquipment(propertyId: string) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (equipmentId: string) =>
+      apiDelete(
+        `/v1/properties/${seg(propertyId)}/equipment/${seg(equipmentId)}`,
+        deletedResponseSchema,
+      ),
+    onSettled: () => queryClient.invalidateQueries({ queryKey: queryKeys.equipment(propertyId) }),
+  });
+}
+
+/** Door and access codes of a property. */
+export function useAccessCodes(propertyId: string) {
+  return useQuery({
+    queryKey: queryKeys.accessCodes(propertyId),
+    queryFn: ({ signal }) =>
+      apiGet(
+        `/v1/properties/${seg(propertyId)}/access-codes`,
+        listAccessCodesResponseSchema,
+        signal,
+      ),
+  });
+}
+
+export function useAddAccessCode(propertyId: string) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (request: CreateAccessCodeRequest) =>
+      apiPost(`/v1/properties/${seg(propertyId)}/access-codes`, accessCodeResponseSchema, request),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: queryKeys.accessCodes(propertyId) }),
+  });
+}
+
+export function useDeleteAccessCode(propertyId: string) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (accessCodeId: string) =>
+      apiDelete(
+        `/v1/properties/${seg(propertyId)}/access-codes/${seg(accessCodeId)}`,
+        deletedResponseSchema,
+      ),
+    onSettled: () => queryClient.invalidateQueries({ queryKey: queryKeys.accessCodes(propertyId) }),
   });
 }

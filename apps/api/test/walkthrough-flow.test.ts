@@ -382,6 +382,82 @@ describe('draft editing', () => {
     expect(draft.content.warnings).toEqual([]);
   });
 
+  /** A processed draft whose walkthrough carried two uploaded reference photos. */
+  async function draftWithPhotos(harness: TestHarness): Promise<string> {
+    const res = await call(harness, 'POST', '/v1/walkthroughs', {
+      propertyId: PROPERTY,
+      areaId: AREA,
+      contentType: 'video/mp4',
+      sizeBytes: 1000,
+      photos: [
+        { contentType: 'image/jpeg', sizeBytes: 3 },
+        { contentType: 'image/jpeg', sizeBytes: 3 },
+      ],
+    });
+    const { walkthrough } = createWalkthroughResponseSchema.parse(res.body);
+    harness.media.markUploaded(walkthrough.media.objectPath, 1000);
+    for (const photo of walkthrough.photos) {
+      harness.media.markUploaded(photo.objectPath, 3, new Uint8Array([1, 2, 3]));
+    }
+    await call(harness, 'POST', `/v1/walkthroughs/${walkthrough.id}/complete`);
+    await harness.settle();
+    const processed = walkthroughResponseSchema.parse(
+      (await call(harness, 'GET', `/v1/walkthroughs/${walkthrough.id}`)).body,
+    ).walkthrough;
+    return processed.draftId ?? '';
+  }
+
+  const withPhotos = (stepPhotoIds: string[], photoIds = ['photo-1', 'photo-2']) => ({
+    ...edit,
+    steps: [{ ...edit.steps[0], photoIds: stepPhotoIds }],
+    photoIds,
+  });
+
+  it('starts every step with no photos attached', async () => {
+    const harness = createTestHarness();
+    const draftId = await draftWithPhotos(harness);
+    const { draft } = getDraftResponseSchema.parse(
+      (await call(harness, 'GET', `/v1/drafts/${draftId}`)).body,
+    );
+    expect(draft.content.photos).toHaveLength(2);
+    expect(draft.content.steps.map((step) => step.photoIds)).toEqual([[]]);
+  });
+
+  it('attaches photos to a step and shows them to employees once published', async () => {
+    const harness = createTestHarness();
+    const draftId = await draftWithPhotos(harness);
+    const res = await put(harness, draftId, withPhotos(['photo-2', 'photo-2', 'photo-1']));
+    expect(res.status).toBe(200);
+    expect(reviewDraftResponseSchema.parse(res.body).draft.content.steps[0]?.photoIds).toEqual([
+      'photo-2',
+      'photo-1',
+    ]);
+
+    await call(harness, 'POST', `/v1/drafts/${draftId}/review`, { decision: 'publish' });
+    const area = getAreaResponseSchema.parse((await call(harness, 'GET', AREA_PATH)).body);
+    expect(area.manual?.content.steps[0]?.photoIds).toEqual(['photo-2', 'photo-1']);
+  });
+
+  it('rejects a step photo that is not one of the draft photos', async () => {
+    const harness = createTestHarness();
+    const draftId = await draftWithPhotos(harness);
+    const res = await put(harness, draftId, withPhotos(['photo-9']));
+    expect(res.status).toBe(400);
+    const after = getDraftResponseSchema.parse(
+      (await call(harness, 'GET', `/v1/drafts/${draftId}`)).body,
+    );
+    expect(after.draft.content.steps[0]?.photoIds).toEqual([]);
+  });
+
+  it('takes a removed photo off every step it was attached to', async () => {
+    const harness = createTestHarness();
+    const draftId = await draftWithPhotos(harness);
+    const res = await put(harness, draftId, withPhotos(['photo-1', 'photo-2'], ['photo-1']));
+    const { draft } = reviewDraftResponseSchema.parse(res.body);
+    expect(draft.content.photos.map((photo) => photo.id)).toEqual(['photo-1']);
+    expect(draft.content.steps[0]?.photoIds).toEqual(['photo-1']);
+  });
+
   it('recomputes uncovered scope lines when a step is removed', async () => {
     const harness = createTestHarness();
     const draftId = await processedDraftId(harness);
